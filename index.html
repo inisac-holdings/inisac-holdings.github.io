@@ -1,0 +1,129 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="INISAC GAMES — Independent mobile games.">
+    <title>INISAC GAMES</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #101112;
+            color: #e8e6df;
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        header {
+            padding: 28px 8%;
+            border-bottom: 1px solid #292929;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 4px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 100px 24px;
+        }
+
+        h1 {
+            font-size: clamp(48px, 9vw, 96px);
+            letter-spacing: -5px;
+            line-height: 1;
+            margin: 0 0 24px;
+        }
+
+        p {
+            color: #999;
+            line-height: 1.7;
+        }
+
+        .game {
+            margin-top: 70px;
+            padding: 40px;
+            border: 1px solid #303030;
+            border-radius: 20px;
+        }
+
+        .game h2 {
+            font-size: 52px;
+            letter-spacing: 5px;
+            margin: 0;
+        }
+
+        .blocks {
+            display: grid;
+            grid-template-columns: repeat(3, 22px);
+            gap: 4px;
+            margin-bottom: 30px;
+        }
+
+        .blocks span {
+            width: 22px;
+            height: 22px;
+            background: #e8e6df;
+            border-radius: 3px;
+        }
+
+        .blocks .empty {
+            background: transparent;
+        }
+
+        footer {
+            padding: 30px 8%;
+            border-top: 1px solid #292929;
+            color: #888;
+            font-size: 13px;
+        }
+
+        a {
+            color: #e8e6df;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>INISAC GAMES</header>
+
+<main>
+    <h1>Simply play.</h1>
+    <p>Independent mobile games. Minimal design.
+       No unnecessary distractions.</p>
+
+    <section class="game">
+        <div class="blocks" aria-hidden="true">
+            <span></span>
+            <span class="empty"></span>
+            <span class="empty"></span>
+            <span></span>
+            <span></span>
+            <span class="empty"></span>
+            <span class="empty"></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <h2>BLOK.</h2>
+        <p>A minimalist block puzzle.
+           Place blocks, clear lines and beat your high score.</p>
+        <p>Coming soon to the App Store.</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 INISAC GAMES</p>
+</footer>
+
+</body>
+</html>
